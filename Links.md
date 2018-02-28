@@ -5,5 +5,5 @@ Sandboxes: https://ericjmritz.wordpress.com/2013/03/13/sandboxing-chunks-of-lua-
 
 
 ## Game design channels
-https://www.youtube.com/channel/UCqJ-Xo29CKyLTjn6z2XwYAw
-https://www.youtube.com/channel/UCutGiN7c5-CEFwm_ccixR3g
+* https://www.youtube.com/channel/UCqJ-Xo29CKyLTjn6z2XwYAw
+* https://www.youtube.com/channel/UCutGiN7c5-CEFwm_ccixR3g
