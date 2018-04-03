@@ -4,7 +4,7 @@ Sandboxes: https://ericjmritz.wordpress.com/2013/03/13/sandboxing-chunks-of-lua-
 
 BUMP: https://github.com/kikito/bump.lua
 
-BUMP example: https://github.com/kikito/bump.lua/blob/demo/
+BUMP example: https://github.com/kikito/bump.lua/tree/demo/
 
 
 ## Game design channels
